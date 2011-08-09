@@ -29,7 +29,7 @@
 
 ### Why does sandbox refuse to make?
 
-In local/onlinejudge/judge/sandbox/sand, run the following commands and send output to hit.moodle@gmail.com
+In local/onlinejudge/judge/sandbox/sand, run the following commands and post output to issues.
 
 ```bash
 uname -a
