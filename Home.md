@@ -25,6 +25,19 @@
 
 [[Screenshots]]
 
+## FAQ
+
+### Why does sandbox refuse to make?
+
+In local/onlinejudge/judge/sandbox/sand, run the following commands and send output to hit.moodle@gmail.com
+
+```bash
+uname -a
+cc -v
+make clean
+make
+```
+
 ## Credits
 
 Sun Zhigang (sunner, 孙志岗) leads the project all the time. It is sponsored by [Harbin Institute of Technology](http://www.hit.edu.cn).
