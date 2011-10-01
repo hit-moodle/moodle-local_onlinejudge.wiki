@@ -21,7 +21,7 @@
 * More details (program output and etc.) can be shown to teachers.
 * Highlight code preview (powered by [SyntaxHighlighter](http://alexgorbatchev.com/wiki/SyntaxHighlighter)).
 * Easy installation, no root required.
-* Translation: English and Simplified Chinese
+* Translation: English, Simplified Chinese and Portuguese
 
 [[Screenshots]]
 
