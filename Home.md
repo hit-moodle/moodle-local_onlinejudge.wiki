@@ -38,6 +38,11 @@ make clean
 make
 ```
 
+### Why pending forever
+1. Check whether the judge daemon (judged) is running. The process's name should be php or php.exe. If not, follow README to launch it.
+2. If the daemon quit by itself, check your PHP log (default to syslog or Windows NT events log) for detail error messages.
+
+
 ## Credits
 
 Sun Zhigang (sunner, 孙志岗) leads the project all the time. It is sponsored by [Harbin Institute of Technology](http://www.hit.edu.cn).
