@@ -2,6 +2,7 @@
 * **New!** Ideone is converted to Sphere Engine.
 * **New!** Syntax Highlighter is now back since online judge 1.9.
 * **New!** Student statistics is back to work again.
+* **New!** Sandbox compilation parameters are passed through the user interface.
 -------
 * Support multi-files assignment. (sandbox only)
 * Global settings.
