@@ -1,6 +1,16 @@
+## How to obtain Sphere Engine credentials?
+In Sphere Engine, there are many APIs; _however, the one we need you to have credentials for is the compilers API_. Steps are:
+
+1. Register for a new account and activate it through your e-mail.
+3. Sign in.
+4. Choose the type of your account that best describes your usage.
+5. Insert the data requested.
+6. After you successfully get to the home page, you will see that the _compilers API_ is disabled because you are on the free plan. You will need to upgrade it, for which you will need to contact the support. 
+7. After you successfully upgrade your plan, on the left sidebar, click "API Tokens". You will see your endpoint (client id) as an URL, for instance, "**1234abcd**.compilers.sphere-engine.com", _please note that you only need to insert the bolded part into the plugin_. And the token which is the API key.
+
 ## Why does sandbox refuse to make?
 
-In local/onlinejudge/judge/sandbox/sand, run the following commands and post output to issues.
+In local/onlinejudge/judge/sandbox/sand, run the following commands and post the output to issues.
 
 ```bash
 uname -a
