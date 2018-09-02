@@ -1,6 +1,6 @@
 * **New!** Compatability to Moodle 3.4+
 * **New!** Ideone is converted to Sphere Engine.
-* **New!** Syntax Highlighter is now back since online judge 1.9.
+* **New!** Syntax Highlighter is now back since [Online Judge 1.9](https://github.com/hit-moodle/onlinejudge).
 * **New!** Student statistics is back to work again.
 * **New!** Sandbox compilation parameters are passed through the user interface.
 -------
